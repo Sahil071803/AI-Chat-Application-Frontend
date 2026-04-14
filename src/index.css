@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  overflow: hidden;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+@keyframes botFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes leftArmWave {
+  0%, 100% {
+    transform: rotate(18deg);
+  }
+  50% {
+    transform: rotate(-8deg);
+  }
+}
+
+@keyframes rightArmFloat {
+  0%, 100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes botBlink {
+  0%, 45%, 100% {
+    transform: scaleY(1);
+  }
+  48%, 52% {
+    transform: scaleY(0.15);
+  }
+}
+
+.animate-botFloat {
+  animation: botFloat 3s ease-in-out infinite;
+}
+
+.animate-leftArmWave {
+  animation: leftArmWave 1.8s ease-in-out infinite;
+}
+
+.animate-rightArmFloat {
+  animation: rightArmFloat 2.4s ease-in-out infinite;
+}
+
+.animate-botBlink {
+  animation: botBlink 4s ease-in-out infinite;
+  transform-origin: center;
+}
